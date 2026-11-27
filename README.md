@@ -1,6 +1,8 @@
 # Diff Speed v3 — SIMD128 WASM Myers Diff
 
-[![make.fun](https://img.shields.io/badge/make.fun-diff--speed--01--run--20261126-blue)](https://make.fun/competitions/diff-speed-01-run-20261126)
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/moonku-ai/diff-speed-01-run-20261126-v3/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/moonku-ai/diff-speed-01-run-20261126-v3/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Entry for the make.fun bounty
